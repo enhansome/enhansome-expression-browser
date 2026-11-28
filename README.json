@@ -297,8 +297,8 @@
             "id": 600210876,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T20:32:59Z",
-            "open_issues": 5,
+            "last_commit": "2026-11-28T12:51:49Z",
+            "open_issues": 4,
             "owner": "camlab-bioml",
             "repo": "rakaia",
             "stars": 74,
@@ -1363,7 +1363,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:37:54.703Z",
+    "last_updated": "2026-11-28T23:57:23.280Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of software and resources for exploring and visualizing (browsing) expression data 😎",
@@ -1375,7 +1375,7 @@
       "open_issues": 1,
       "owner": "federicomarini",
       "repo": "awesome-expression-browser",
-      "stars": 143,
+      "stars": 142,
       "topics": [
         "atlas",
         "awesome-list",
