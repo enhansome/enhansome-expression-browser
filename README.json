@@ -15,11 +15,11 @@
             "id": 105615409,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T20:05:34Z",
-            "open_issues": 138,
+            "last_commit": "2026-12-31T12:28:36Z",
+            "open_issues": 141,
             "owner": "chanzuckerberg",
             "repo": "cellxgene",
-            "stars": 792,
+            "stars": 794,
             "topics": [
               "dataviz",
               "scientific",
@@ -40,13 +40,13 @@
             "description": "Vitessce is a visual integration tool for exploration of spatial single-cell experiments. ",
             "homepage": "http://vitessce.io",
             "id": 161811262,
-            "language": "JavaScript",
+            "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T15:10:30Z",
-            "open_issues": 539,
+            "last_commit": "2026-12-31T15:58:04Z",
+            "open_issues": 509,
             "owner": "vitessce",
             "repo": "vitessce",
-            "stars": 276,
+            "stars": 278,
             "topics": [
               "data-visualization",
               "hidivelab",
@@ -72,11 +72,11 @@
             "id": 113333302,
             "language": "R",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-11T12:29:51Z",
+            "last_commit": "2026-12-28T12:24:08Z",
             "open_issues": 34,
             "owner": "iSEE",
             "repo": "iSEE",
-            "stars": 230,
+            "stars": 228,
             "topics": [
               "clustering",
               "dimension-reduction",
@@ -109,7 +109,7 @@
             "open_issues": 36,
             "owner": "SGDDNB",
             "repo": "ShinyCell",
-            "stars": 219,
+            "stars": 221,
             "topics": []
           },
           "first_seen": "2026-08-29T01:53:29.537Z"
@@ -151,7 +151,7 @@
             "open_issues": 10,
             "owner": "Japrin",
             "repo": "STARTRAC",
-            "stars": 128,
+            "stars": 127,
             "topics": []
           },
           "first_seen": "2026-08-29T01:53:29.537Z"
@@ -168,8 +168,8 @@
             "id": 225913568,
             "language": "R",
             "license": "Artistic-2.0",
-            "last_commit": "2026-12-01T16:19:53Z",
-            "open_issues": 30,
+            "last_commit": "2026-12-21T19:35:34Z",
+            "open_issues": 29,
             "owner": "LieberInstitute",
             "repo": "spatialLIBD",
             "stars": 118,
@@ -272,8 +272,8 @@
             "id": 54125413,
             "language": "Ruby",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-02T14:39:32Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-31T17:54:35Z",
+            "open_issues": 6,
             "owner": "broadinstitute",
             "repo": "single_cell_portal_core",
             "stars": 76,
@@ -297,8 +297,8 @@
             "id": 600210876,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T16:34:24Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-16T17:02:25Z",
+            "open_issues": 6,
             "owner": "camlab-bioml",
             "repo": "rakaia",
             "stars": 75,
@@ -461,7 +461,7 @@
             "open_issues": 2,
             "owner": "NCBI-Hackathons",
             "repo": "rnaseqview",
-            "stars": 39,
+            "stars": 40,
             "topics": []
           },
           "first_seen": "2026-08-29T01:53:29.537Z"
@@ -541,7 +541,7 @@
             "open_issues": 11,
             "owner": "nasqar",
             "repo": "seuratv3wizard",
-            "stars": 33,
+            "stars": 32,
             "topics": [
               "bioinformatics",
               "r",
@@ -686,31 +686,6 @@
         },
         {
           "node_type": "item",
-          "title": "DISCO",
-          "description": ", a database of Deeply Integrated human Single-Cell Omics data. Described in https://doi.org/10.1093/nar/gkab1020, source code (for FastIntegration) available at https://github.com/JinmiaoChenLab/FastIntegration",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "FastIntegrate integrates thousands of scRNA-seq datasets and outputs batch-corrected values for downstream analysis",
-            "homepage": null,
-            "id": 381959988,
-            "language": "R",
-            "license": null,
-            "last_commit": "2024-10-25T11:00:58Z",
-            "open_issues": 2,
-            "owner": "JinmiaoChenLab",
-            "repo": "FastIntegration",
-            "stars": 22,
-            "topics": [
-              "data-integration",
-              "disco",
-              "single-cell"
-            ]
-          },
-          "first_seen": "2026-08-29T01:53:29.537Z"
-        },
-        {
-          "node_type": "item",
           "title": "dseqr",
           "description": ", a GUI to explore and combine scRNA-seq data. Project website available at https://docs.dseqr.com/",
           "children": [],
@@ -747,8 +722,8 @@
             "id": 289995740,
             "language": "Jupyter Notebook",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T14:58:56Z",
-            "open_issues": 196,
+            "last_commit": "2027-01-01T09:47:16Z",
+            "open_issues": 191,
             "owner": "IGS",
             "repo": "gEAR",
             "stars": 22,
@@ -781,6 +756,31 @@
             "repo": "scelvis",
             "stars": 22,
             "topics": []
+          },
+          "first_seen": "2026-08-29T01:53:29.537Z"
+        },
+        {
+          "node_type": "item",
+          "title": "DISCO",
+          "description": ", a database of Deeply Integrated human Single-Cell Omics data. Described in https://doi.org/10.1093/nar/gkab1020, source code (for FastIntegration) available at https://github.com/JinmiaoChenLab/FastIntegration",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "FastIntegrate integrates thousands of scRNA-seq datasets and outputs batch-corrected values for downstream analysis",
+            "homepage": null,
+            "id": 381959988,
+            "language": "R",
+            "license": null,
+            "last_commit": "2024-10-25T11:00:58Z",
+            "open_issues": 2,
+            "owner": "JinmiaoChenLab",
+            "repo": "FastIntegration",
+            "stars": 21,
+            "topics": [
+              "data-integration",
+              "disco",
+              "single-cell"
+            ]
           },
           "first_seen": "2026-08-29T01:53:29.537Z"
         },
@@ -870,39 +870,6 @@
         },
         {
           "node_type": "item",
-          "title": "Neuroexpresso",
-          "description": ", for the analysis of brain cell type expression profiles. Source available here, https://github.com/PavlidisLab/neuroexpresso, publication: https://www.eneuro.org/content/4/6/ENEURO.0212-17.2017",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": ":bar_chart: Gene expression in neuroexpresso database",
-            "homepage": "https://neuroexpresso.msl.ubc.ca",
-            "id": 34965276,
-            "language": "R",
-            "license": "GPL-2.0",
-            "last_commit": "2024-10-25T06:15:48Z",
-            "open_issues": 10,
-            "owner": "PavlidisLab",
-            "repo": "neuroexpresso",
-            "stars": 18,
-            "topics": [
-              "bioinformatics",
-              "gene-expression",
-              "mancarci-2017",
-              "neurobiology",
-              "neuroexpresso",
-              "neuroinformatics",
-              "neuron",
-              "neuroscience",
-              "r",
-              "shiny",
-              "visualization"
-            ]
-          },
-          "first_seen": "2026-08-29T01:53:29.537Z"
-        },
-        {
-          "node_type": "item",
           "title": "HTSVis",
           "description": ", for image screening. Code available at https://github.com/boutroslab/HTSvis, described in https://academic.oup.com/bioinformatics/article/33/18/2960/3827333",
           "children": [],
@@ -919,6 +886,39 @@
             "repo": "HTSvis",
             "stars": 17,
             "topics": []
+          },
+          "first_seen": "2026-08-29T01:53:29.537Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Neuroexpresso",
+          "description": ", for the analysis of brain cell type expression profiles. Source available here, https://github.com/PavlidisLab/neuroexpresso, publication: https://www.eneuro.org/content/4/6/ENEURO.0212-17.2017",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": ":bar_chart: Gene expression in neuroexpresso database",
+            "homepage": "https://neuroexpresso.msl.ubc.ca",
+            "id": 34965276,
+            "language": "R",
+            "license": "GPL-2.0",
+            "last_commit": "2024-10-25T06:15:48Z",
+            "open_issues": 10,
+            "owner": "PavlidisLab",
+            "repo": "neuroexpresso",
+            "stars": 17,
+            "topics": [
+              "bioinformatics",
+              "gene-expression",
+              "mancarci-2017",
+              "neurobiology",
+              "neuroexpresso",
+              "neuroinformatics",
+              "neuron",
+              "neuroscience",
+              "r",
+              "shiny",
+              "visualization"
+            ]
           },
           "first_seen": "2026-08-29T01:53:29.537Z"
         },
@@ -1101,8 +1101,8 @@
             "id": 76496360,
             "language": "JavaScript",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-23T04:30:25Z",
-            "open_issues": 137,
+            "last_commit": "2026-12-29T20:56:20Z",
+            "open_issues": 134,
             "owner": "MD-Anderson-Bioinformatics",
             "repo": "NG-CHM",
             "stars": 10,
@@ -1363,7 +1363,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T15:16:27.392Z",
+    "last_updated": "2027-01-02T00:05:47.281Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of software and resources for exploring and visualizing (browsing) expression data 😎",
